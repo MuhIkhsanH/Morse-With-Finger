@@ -1,0 +1,14 @@
+
+Python: 3.11.0
+
+TensorFlow: 2.19.0
+
+Keras: 2.14.0
+
+protobuf: 3.20.3
+
+MediaPipe: 0.10.8
+
+ml-dtypes: 0.5.1
+
+wrapt: 1.17.2
